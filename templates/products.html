@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Products</title>
+</head>
+<body>
+
+<h2>Products Page</h2>
+
+{% for p in products %}
+<div style="border:1px solid black; padding:10px; margin:10px;">
+
+    <img src="{{ p.image }}" width="150">
+
+    <h3>{{ p.name }}</h3>
+    <p>₹{{ p.price }}</p>
+
+    <a href="/add-to-cart/{{ p.id }}">
+        <button>Add to Cart</button>
+    </a>
+
+</div>
+{% endfor %}
+
+<br>
+<a href="/cart">Go to Cart</a>
+
+</body>
+</html>
